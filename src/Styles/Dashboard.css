@@ -1,0 +1,12 @@
+.title {
+  .title {
+    height: 40px;
+    padding: 20px;
+    background-color: #ccc;
+    color: rgb(255, 255, 255);
+  }
+}
+.right {
+  position: relative;
+  left: 300px;
+}

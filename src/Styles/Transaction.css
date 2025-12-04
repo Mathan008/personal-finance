@@ -1,0 +1,156 @@
+/* TITLE PERFECT CENTER + RIGHT GAP */
+.title {
+  height: 40px;
+  padding: 20px;
+  background-color: #ccc;
+  color: rgb(255, 255, 255);
+}
+
+/* TOP BAR: INPUT LEFT — FILTERS RIGHT */
+.transaction-top-bar {
+  width: 80%; /* align nicely */
+  margin: auto; /* center bar */
+  display: flex;
+  gap: 500px;
+  align-items: center;
+  margin-bottom: 25px;
+  position: relative;
+  top: 50px;
+}
+
+/* INPUT BOX */
+.search input {
+  padding: 10px;
+  width: 260px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  position: relative;
+  bottom: 15px;
+  right: 53px;
+}
+
+/* CENTER TABLE */
+.transaction-table {
+  width: 1000px; /* Your required width */
+  /* height: 500px;    Your required height   CENTER the table */
+  border-collapse: collapse;
+  border: 1px solid #ccc;
+  position: relative;
+  top: 40px;
+  left: 50px;
+}
+
+.transaction-table tr {
+  padding: 10px;
+}
+
+.transaction-table td {
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+.transaction-table thead td {
+  background: #f2f2f2;
+  font-weight: bold;
+}
+/* .status{
+  position: relative;
+  right: 200px;
+  bottom: px;
+
+}
+.btn{
+  width: 100%;
+  background-color: white;
+  border-style: none;
+
+}
+.category{
+  position: relative;
+  left: 50px;
+} */
+
+.filter-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  position: relative;
+  bottom: 20px;
+  right: 90px;
+}
+
+/* Filter icon button */
+.filter-section button {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* ----- STATUS DROPDOWN (LEFT SIDE) ----- */
+.status {
+  position: absolute;
+  top: 8px; /* below button */
+  right: 100%; /* 👈 shift to left */
+  margin-right: 8px;
+
+  width: 100px; /* 👈 minimized width */
+  background: #ffffff;
+  padding: 10px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* center options */
+  gap: 8px;
+  z-index: 200;
+}
+
+/* ----- CATEGORY DROPDOWN (RIGHT SIDE) ----- */
+.category {
+  position: absolute;
+  top: 8px; /* below button */
+  left: 102%; /* 👈 shift to right */
+  margin-left: 8px;
+
+  width: 80px; /* 👈 minimized width */
+  background: #ffffff;
+  padding: 10px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* center options */
+  gap: 8px;
+  z-index: 200;
+}
+
+/* Option buttons */
+.btn {
+  padding: 6px 10px;
+  width: 100%;
+  background: #f3f3f3;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  text-align: center;
+  transition: 0.25s ease;
+}
+
+.btn:hover {
+  background: #000;
+  color: teal;
+  transform: scale(1.03);
+}
+.report {
+  height: 40px;
+  padding: 20px;
+  background-color: #ccc;
+  color: rgb(255, 255, 255);
+}
+.transaction-page {
+  height: 120vh;
+  overflow-y: hidden;
+}

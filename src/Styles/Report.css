@@ -1,0 +1,132 @@
+.summary-boxes {
+  display: flex;
+  justify-content: space-between;
+}
+.report-table {
+  position: relative;
+  bottom: 350px;
+  left: 220px;
+  width: 950px;
+  border: 1px solid gray;
+  z-index: 100;
+  border-collapse: collapse;
+  margin-top: 70px;
+  font-size: 14px;
+}
+
+.report-table th,
+.report-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+.report-table th {
+  background-color: #333;
+  color: white;
+}
+
+.report-table tr.expense {
+  background-color: #f44336;
+  color: white;
+}
+
+.report-table tr.income {
+  background-color: #4caf50;
+  color: white;
+}
+
+.report-table tr:hover {
+  opacity: 0.85;
+}
+
+.cards {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  gap: 80px;
+  height: fit-content;
+  padding: 20px;
+  margin-top: 70px;
+}
+
+.summary-box1,
+.summary-box2,
+.summary-box3 {
+  border-radius: 8px;
+  padding: 20px;
+  color: white;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  width: 200px;
+}
+
+.summary-box1 {
+  background-color: #ffc107;
+}
+
+.summary-box2 {
+  background-color: #28a745;
+}
+
+.summary-box3 {
+  background-color: #dc3545;
+  color: white;
+}
+
+.summary-box1 h5,
+.summary-box2 h5,
+.summary-box3 h5 {
+  margin: 0 0 10px 0;
+  font-weight: 500;
+}
+
+.summary-box1 p,
+.summary-box2 p,
+.summary-box3 p {
+  margin: 10px 0 5px 0;
+  font-weight: 400;
+}
+.cards {
+  position: relative;
+  right: 8%;
+  bottom: 40px;
+}
+
+.summary-box3:hover {
+  position: relative;
+  bottom: 10px;
+}
+.summary-box2:hover {
+  position: relative;
+  bottom: 10px;
+}
+.summary-box1:hover {
+  position: relative;
+  bottom: 10px;
+}
+* {
+  height: fit-content;
+}
+.download-btn {
+  position: relative;
+  bottom: 300px;
+  left: 100%;
+  background-color: skyblue;
+  border: none;
+  color: grey;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.right-panel {
+  display: flex;
+  padding: 20px;
+  position: relative;
+  bottom: 20px;
+  flex-direction: column;
+}
+.right-bottom {
+  position: relative;
+  top: 320px;
+  right: 280px;
+}
